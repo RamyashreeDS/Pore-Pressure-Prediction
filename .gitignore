@@ -1,0 +1,22 @@
+# Well data belongs to DGPC (Pakistan) and is not redistributed. Put the 21 well
+# CSVs and "Lat Longs Potwar.xlsx" in data/raw/ to reproduce the results.
+data/
+
+# Per-sample outputs contain the interpreted pore-pressure labels and log values,
+# so they are not published. Rerun scripts 02 and 04 to recreate them.
+results/preds_*.csv.gz
+results/shap_samples*.csv.gz
+results/dst_check.csv
+results/well_summary.csv
+
+# Paper drafts, review correspondence and working notes (not public before publication)
+paper/
+scripts/11_response_doc.py
+
+# Local logs, caches and OS files
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+~$*

@@ -1,0 +1,41 @@
+family,comparison,mean_rmse_diff,ci_lo,ci_hi,wilcoxon_p,wells_improved,n_wells,holm_p
+A: vs Eaton,ridge - eaton,27.4737,-169.5055,183.8633,0.2428,6,21,0.9714
+A: vs Eaton,rf - eaton,-78.0761,-280.87,73.5436,0.7854,8,21,1.0
+A: vs Eaton,xgb - eaton,-102.2712,-293.3629,39.5374,0.7593,10,21,1.0
+A: vs Eaton,mlp - eaton,-62.0188,-254.5325,87.8595,0.8117,9,21,1.0
+A: vs Eaton,cnn - eaton,-227.7264,-401.0973,-78.4178,0.0049,17,21,0.0293
+A: vs Eaton,avg - eaton,-169.2016,-354.7198,-29.8872,0.0421,16,21,0.2104
+B: physics - raw,ridge,-81.6913,-196.976,8.1841,0.3377,12,21,1.0
+B: physics - raw,rf,-33.2298,-70.8547,3.9485,0.0958,14,21,0.479
+B: physics - raw,xgb,-48.6861,-91.6313,-5.4413,0.0263,16,21,0.158
+B: physics - raw,mlp,11.2707,-38.3314,62.774,0.7854,10,21,1.0
+B: physics - raw,cnn,-38.5848,-110.9167,10.9636,0.3737,13,21,1.0
+B: physics - raw,avg,-37.8765,-84.9256,6.9548,0.0958,15,21,0.479
+C: no-interp vs Eaton (global trend),ridge - eaton_g,-11.5129,-158.9634,146.9279,0.4319,14,21,0.4319
+C: no-interp vs Eaton (global trend),rf - eaton_g,-88.7856,-206.6045,12.3156,0.179,13,21,0.358
+C: no-interp vs Eaton (global trend),xgb - eaton_g,-91.9688,-191.0543,-6.3015,0.0701,14,21,0.2104
+C: no-interp vs Eaton (global trend),mlp - eaton_g,-104.3063,-191.408,-16.4219,0.0384,15,21,0.1538
+C: no-interp vs Eaton (global trend),cnn - eaton_g,-159.3565,-251.6877,-61.9162,0.0043,18,21,0.0214
+C: no-interp vs Eaton (global trend),avg - eaton_g,-150.5394,-242.9466,-65.2751,0.0025,17,21,0.0149
+D: all - no-interp,ridge,-53.4332,-140.0242,32.1287,0.3038,12,21,0.3038
+D: all - no-interp,rf,-81.7103,-117.4745,-48.1557,0.0001,19,21,0.0006
+D: all - no-interp,xgb,-102.7223,-149.335,-58.773,0.0003,18,21,0.0012
+D: all - no-interp,mlp,-50.1323,-109.5006,14.2362,0.0646,16,21,0.1293
+D: all - no-interp,cnn,-160.7897,-249.8287,-62.8191,0.0016,17,21,0.0048
+D: all - no-interp,avg,-111.082,-152.5074,-66.3326,0.0001,19,21,0.0007
+E: uncapped vs Eaton,mlp_raw - eaton,-20.7447,-202.9868,134.9201,0.6578,8,21,0.6578
+E: uncapped vs Eaton,cnn_raw - eaton,102.5278,-340.681,827.5479,0.0384,16,21,0.1153
+E: uncapped vs Eaton,avg_raw - eaton,-120.2082,-316.1552,50.0091,0.1571,15,21,0.3143
+F: window,xgbwin - eaton,-271.6714,-462.2584,-110.2903,0.0019,17,21,0.0037
+F: window,xgbwin - xgb,-169.4002,-247.8977,-90.4703,0.0005,19,21,0.0015
+F: window,xgbwin - cnn,-43.9451,-94.561,10.5649,0.076,15,21,0.076
+G: all - depth,rf: all - depth,-213.3898,-297.3934,-136.0584,0.0,19,21,0.0001
+G: all - depth,xgb: all - depth,-220.0071,-308.1701,-139.9581,0.0,19,21,0.0
+G: all - depth,mlp: all - depth,-155.2294,-258.399,-56.283,0.0101,15,21,0.0101
+G: all - depth,cnn: all - depth,-321.7646,-449.6775,-199.3178,0.0001,19,21,0.0001
+G: all - depth,avg: all - depth,-271.0179,-365.0128,-182.0944,0.0,20,21,0.0
+G: all - depthstress,rf: all - depthstress,-248.1872,-330.2466,-174.7317,0.0,20,21,0.0
+G: all - depthstress,xgb: all - depthstress,-246.1425,-325.3712,-169.7555,0.0,19,21,0.0
+G: all - depthstress,mlp: all - depthstress,-271.3079,-436.7474,-125.9507,0.001,16,21,0.001
+G: all - depthstress,cnn: all - depthstress,-403.846,-573.9541,-250.7084,0.0001,17,21,0.0001
+G: all - depthstress,avg: all - depthstress,-303.7872,-401.0704,-213.1341,0.0,20,21,0.0

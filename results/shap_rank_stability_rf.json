@@ -1,0 +1,25 @@
+{
+  "kendall_tau_mean": 0.814141414141414,
+  "kendall_tau_min": 0.5454545454545454,
+  "kendall_tau_max": 0.9999999999999998,
+  "n_pairs": 210,
+  "top_feature_counts": {
+    "hp": 20,
+    "ob": 1
+  },
+  "mean_rank": {
+    "hp": 1.05,
+    "tvd": 2.43,
+    "eaton_ratio": 3.33,
+    "ob": 3.62,
+    "dt_nct": 5.57,
+    "hp_gradient": 6.14,
+    "ob_gradient": 6.38,
+    "dt": 8.29,
+    "log_res": 8.76,
+    "rhob": 9.67,
+    "sphi": 10.9,
+    "gr": 11.86
+  },
+  "max_abs_pred_mismatch_psi": 6.366462912410498e-12
+}

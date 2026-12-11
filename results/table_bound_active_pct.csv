@@ -1,0 +1,17 @@
+protocol,features,n_above_ob_cnn,n_above_ob_mlp
+blind,all,0.0,0.0
+blind,depth,0.0,0.0
+blind,depthstress,0.0,0.0
+blind,nointerp,0.248,0.246
+blind,raw,0.948,0.197
+logo,all,0.068,0.01
+logo,nointerp,0.772,0.088
+logo,raw,0.239,0.033
+lowo,all,0.042,0.059
+lowo,depth,0.0,0.0
+lowo,depthstress,0.0,0.0
+lowo,nointerp,0.296,0.053
+lowo,raw,0.412,0.043
+random,all,0.003,0.005
+random,nointerp,0.017,0.009
+random,raw,0.008,0.009

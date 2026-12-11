@@ -1,0 +1,14 @@
+{
+  "labels_above_ob": 12,
+  "labels_above_ob_max_ratio": 1.2020756317218362,
+  "labels_above_ob_wells": [
+    "JOYAMAIR-4",
+    "MISSA KESWAL-02"
+  ],
+  "n_samples": 57705,
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}
